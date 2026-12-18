@@ -1,0 +1,9 @@
+.venv/
+.bootstrap/
+.env
+*.log
+__pycache__/
+storage/
+model/
+.DS_Store
+reports/comparison.csv

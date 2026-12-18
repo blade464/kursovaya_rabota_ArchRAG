@@ -1,0 +1,12 @@
+{
+  "top1": 44,
+  "top3": 47,
+  "style_ok": 27,
+  "accepted": 38,
+  "test": 50,
+  "index": 243,
+  "accepted_correct": 38,
+  "mean_seconds": 0.015,
+  "text_ok": 10,
+  "text_total": 10
+}

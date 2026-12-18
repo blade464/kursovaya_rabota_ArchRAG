@@ -1,0 +1,93 @@
+/* Минимальный интерфейс Streamlit. Кнопку открытия панели оставляем доступной. */
+[data-testid="stAppDeployButton"], [data-testid="stMainMenu"],
+[data-testid="stMainMenuButton"], [data-testid="stToolbarActions"],
+#MainMenu, .stAppDeployButton, [data-testid="stDecoration"] {display:none!important}
+[data-testid="stHeader"] {background:transparent;height:3rem}
+[data-testid="stAppViewContainer"], [data-testid="stApp"], body, button,
+textarea, input, p, a, h1, h2, h3, label, [data-testid="stCaptionContainer"] {
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif!important;
+}
+[data-testid="stMainBlockContainer"], [data-testid="stBottomBlockContainer"] {
+  max-width:824px;margin:auto;padding-inline:2rem;
+}
+[data-testid="stMainBlockContainer"] {padding-top:3rem;padding-bottom:3rem}
+[data-testid="stMainBlockContainer"]:has(.st-key-ask01),
+[data-testid="stMainBlockContainer"]:has([data-testid="stSelectbox"]) {max-width:1120px}
+h1 {font-weight:550!important;font-size:1.85rem!important;letter-spacing:-.035em}
+a {text-underline-offset:3px}
+[data-testid="stCaptionContainer"] p {color:#707076;font-size:13px}
+.stButton button {border-radius:11px;border-color:#e4e4e6}
+.stButton button:hover {background:#f5f5f6;color:#171719;border-color:#ddd}
+[data-testid="stImage"] img {border-radius:12px}
+
+/* Навигация */
+[data-testid="stSidebar"] {background:#f7f7f8;border-right:1px solid #ececee}
+[data-testid="stSidebarHeader"] {height:3.2rem;padding:.65rem .75rem 0}
+[data-testid="stSidebarUserContent"] {padding:.25rem .8rem 1rem}
+[data-testid="stSidebarUserContent"] > div > [data-testid="stVerticalBlock"] {
+  min-height:calc(100dvh - 5.8rem);gap:3px
+}
+.brand {display:flex;align-items:center;gap:9px;font-size:17px;font-weight:600;
+  letter-spacing:-.5px;margin:2px 10px 19px}
+.brand::before, .welcome-mark::before {
+  content:""; display:block; width:19px; height:21px; box-sizing:border-box;
+  border:2px solid currentColor; border-bottom:none; border-radius:18px 18px 0 0;
+  background:radial-gradient(ellipse at 50% 100%,transparent 42%,currentColor 45% 59%,transparent 62%) top center / 100% 8px no-repeat,
+             linear-gradient(to right,transparent 19%,currentColor 19% 32%,transparent 32% 68%,currentColor 68% 81%,transparent 81%) bottom center / 100% calc(100% - 8px) no-repeat;
+}
+[data-testid="stSidebar"] .stButton button, .st-key-examples button {
+  justify-content:flex-start;background:transparent;color:#28282a;text-align:left;
+  min-height:36px;border:0;border-radius:9px;padding:7px 10px;box-shadow:none;
+}
+[data-testid="stSidebar"] .stButton button p, .st-key-examples button p {
+  font-size:14px;line-height:1.45;text-align:left
+}
+[data-testid="stSidebar"] .stButton button p {
+  overflow:hidden;text-overflow:ellipsis;white-space:nowrap;display:block
+}
+[data-testid="stSidebar"] .stButton button [data-testid="stMarkdownContainer"] {
+  overflow:hidden;min-width:0
+}
+[data-testid="stSidebar"] .stButton button:hover {background:#ededee}
+[data-testid="stSidebar"] button[kind="primary"] {background:#e8e8ea}
+[data-testid="stSidebar"] [data-testid="stIconMaterial"] {font-size:19px}
+.st-key-recents {margin-top:20px;gap:2px!important}
+.st-key-recents [data-testid="stCaptionContainer"] {margin:0 10px 5px}
+[data-testid="stSidebarContent"] {padding-inline:0}
+[data-testid="stLayoutWrapper"]:has(> .st-key-settings) {margin-top:auto}
+[data-testid="stSidebar"] .stButton button > div,
+[data-testid="stSidebar"] .stButton button > div > span,
+.st-key-examples button > div, .st-key-examples button > div > span {justify-content:flex-start;min-width:0}
+.st-key-settings {border-top:1px solid #e6e6e8;padding:15px 9px 0;gap:6px!important}
+.st-key-settings p {font-size:14px}
+
+/* Стартовый экран и поле ввода */
+.st-key-welcome {padding-top:clamp(2rem,calc(41dvh - 214px),17rem);gap:12px!important}
+.welcome-mark {display:flex;justify-content:center;color:#212123}
+.welcome-mark::before {transform:scale(1.6);margin:8px 0}
+.st-key-welcome h1 {text-align:center;padding:0 0 15px;line-height:1.25}
+[data-testid="stChatInput"] {
+  background:white!important;border-radius:22px!important;border:1px solid #dadadd!important;
+  box-shadow:0 2px 8px #0000000a,0 6px 24px #00000005;padding:8px;
+}
+[data-testid="stChatInput"] > div {background:white!important;border:0!important;box-shadow:none!important;border-radius:16px}
+[data-testid="stChatInput"]:focus-within {border-color:#adadb1!important}
+[data-testid="stChatInput"] textarea {font-size:16px!important;background:white!important}
+[data-testid="stChatInputSubmitButton"] {background:#202123!important;color:white!important;border-radius:50%!important}
+[data-testid="stChatInputSubmitButton"]:disabled {background:#d7d7da!important}
+.st-key-examples {gap:3px!important;margin:6px auto 0;max-width:442px}
+.st-key-examples button {padding:10px 14px;color:#56565c}
+.st-key-examples button:hover {background:#f7f7f8}
+.st-key-examples [data-testid="stIconMaterial"] {color:#77777d;font-size:19px}
+[data-testid="stChatMessage"] {border-radius:18px;padding:1rem}
+[data-testid="stChatMessage"] p {line-height:1.6}
+[data-testid="stChatMessage"]:has([data-testid="stChatMessageAvatarUser"]) {
+  width:fit-content;max-width:90%;margin-left:auto;background:#f4f4f5;
+}
+[data-testid="stChatMessageAvatarUser"] {display:none}
+@media (max-width:700px) {
+  [data-testid="stMainBlockContainer"], [data-testid="stBottomBlockContainer"] {padding-inline:1rem}
+  .st-key-welcome {padding-top:clamp(1rem,12dvh,6rem)}
+  .st-key-welcome h1 {font-size:1.55rem!important}
+  .st-key-examples button {padding-inline:6px}
+}

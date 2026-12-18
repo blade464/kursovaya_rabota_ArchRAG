@@ -1,0 +1,19 @@
+[client]
+toolbarMode="minimal"
+
+[theme]
+base="light"
+primaryColor="#202123"
+backgroundColor="#FFFFFF"
+secondaryBackgroundColor="#F6F6F7"
+textColor="#202123"
+font="sans serif"
+
+[server]
+headless=true
+address="127.0.0.1"
+maxUploadSize=12
+fileWatcherType="none"
+
+[browser]
+gatherUsageStats=false
